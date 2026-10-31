@@ -1,0 +1,1 @@
+<sub>Skills by [Superpowers](https://github.com/obra/superpowers) · Subagents by [everything-claude-code](https://github.com/affaan-m/everything-claude-code) · Search by [ripgrep](https://github.com/BurntSushi/ripgrep) — all MIT</sub>
